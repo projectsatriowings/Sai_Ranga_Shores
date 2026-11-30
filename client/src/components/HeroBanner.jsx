@@ -86,8 +86,8 @@ const HIGHLIGHT_CARDS = [
     badgeClass: 'hero-feat-badge--nopets',
     kicker: 'STAY TIMINGS & RULES',
     hasRateLine: false,
-    heading: 'In: 11:00 AM · Out: 10:00 AM',
-    desc: 'Relaxed 11 AM check-in, 10 AM check-out. Strictly no pets on property.',
+    heading: 'In: 12:00 PM · Out: 10:00 AM',
+    desc: 'Relaxed 12 PM check-in, 10 AM check-out. Strictly no pets on property.',
   },
   {
     id: 'location',

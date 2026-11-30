@@ -10,5 +10,5 @@ export function bookingMessage({ arrival, departure, guests, breakdown }) {
     ? `\nStay Duration: ${breakdown.nights} Night${breakdown.nights > 1 ? 's' : ''}\nEstimated Total: ${breakdown.formattedTotal} (Free Breakfast Included)`
     : '\n(Tariff: ₹10,000 working days / ₹12,000 weekends with free breakfast)';
 
-  return `Hello Ramesh! I would like to check availability at Sai Ranga Shores Beach Home (near Pondicherry on ECR, 40 kms before Pondicherry) for ${guests} guest${guests > 1 ? 's' : ''} (Max 6 people).\nArrival: ${fmt(arrival)} (Check-in 11 AM)\nDeparture: ${fmt(departure)} (Check-out 10 AM)${tariffDetail}\nHouse rule: No pets allowed.`;
+  return `Hello Ramesh! I would like to check availability at Sai Ranga Shores Beach Home (near Pondicherry on ECR, 40 kms before Pondicherry) for ${guests} guest${guests > 1 ? 's' : ''} (Max 6 people).\nArrival: ${fmt(arrival)} (Check-in 12 PM)\nDeparture: ${fmt(departure)} (Check-out 10 AM)${tariffDetail}\nHouse rule: No pets allowed.`;
 }

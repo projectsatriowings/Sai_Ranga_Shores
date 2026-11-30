@@ -34,7 +34,7 @@ export const SITE = {
   fullLocationNote: 'Near Pondicherry on ECR — 40 kms before Pondicherry, a drive of 45 minutes to 1 hour depending on traffic and speed.',
 
   // Timings & House Rules
-  checkIn: '11:00 AM',
+  checkIn: '12:00 PM',
   checkOut: '10:00 AM',
   petPolicy: 'No pets allowed',
   maxGuests: 6,
@@ -48,7 +48,7 @@ export const SITE = {
 // Tariffs & Accommodation Rates
 export const TARIFFS = {
   maxGuests: 6,
-  checkIn: '11:00 AM',
+  checkIn: '12:00 PM',
   checkOut: '10:00 AM',
   petPolicy: 'No pets allowed',
   location: 'Near Pondicherry on ECR (40 kms before Pondicherry, 45 min – 1 hr drive)',
@@ -76,7 +76,7 @@ export const TARIFFS = {
 };
 
 export const HOUSE_RULES = [
-  { icon: 'clock', label: 'Check-in', value: '11:00 AM' },
+  { icon: 'clock', label: 'Check-in', value: '12:00 PM' },
   { icon: 'clock', label: 'Check-out', value: '10:00 AM' },
   { icon: 'nopets', label: 'Pet Policy', value: 'No pets allowed' },
   { icon: 'guests', label: 'Guest Limit', value: 'Max 6 People' },
@@ -182,7 +182,7 @@ export const FACILITIES = [
   { icon: 'pool', title: 'Private Swimming Pool', text: 'Refreshing sheltered plunge pool with daytime loungers & night lighting' },
   { icon: 'beach', title: 'Beach Access', text: 'Sand just steps away near Pondicherry on ECR' },
   { icon: 'roof', title: 'Rooftop Pavilion', text: 'Sunrise coffee and panoramic 360° ocean views' },
-  { icon: 'clock', title: 'Check-in & Check-out', text: 'Check-in: 11:00 AM • Check-out: 10:00 AM' },
+  { icon: 'clock', title: 'Check-in & Check-out', text: 'Check-in: 12:00 PM • Check-out: 10:00 AM' },
   { icon: 'nopets', title: 'Pet Policy', text: 'No pets allowed on the property' },
   { icon: 'road', title: 'Location on ECR', text: '40 kms before Pondicherry (45m–1h drive)' },
   { icon: 'wifi', title: 'Free Wi-Fi', text: 'Stay connected throughout the property' },

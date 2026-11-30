@@ -5,7 +5,7 @@
  *  - Working days (Mon - Fri): ₹10,000 / night with free breakfast
  *  - Weekends (Sat - Sun): ₹12,000 / night with free breakfast
  *  - Maximum capacity: 6 guests (flat rate covers 1 to 6 people)
- *  - Check-in: 11:00 AM | Check-out: 10:00 AM
+ *  - Check-in: 12:00 PM | Check-out: 10:00 AM
  *  - Pets: No pets allowed
  *  - Location: Near Pondicherry on ECR (40 kms before Pondicherry, 45m-1h drive)
  */

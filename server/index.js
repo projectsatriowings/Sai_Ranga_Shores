@@ -138,7 +138,7 @@ async function handleApi(req, res, url) {
       breakfast: 'Complimentary included for all guests',
       maxGuests: 6,
       selectedGuests: guests,
-      checkInTime: '11:00 AM',
+      checkInTime: '12:00 PM',
       checkOutTime: '10:00 AM',
       petPolicy: 'No pets allowed',
       location: 'near Pondicherry on ECR (40 kms before Pondicherry, 45m-1h drive)',

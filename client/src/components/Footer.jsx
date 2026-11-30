@@ -75,7 +75,7 @@ export default function Footer() {
                 ))}
               </ul>
               <div className="footer-timings-compact">
-                <span>Check-in: <strong>11:00 AM</strong></span>
+                <span>Check-in: <strong>12:00 PM</strong></span>
                 <span className="footer-timings-dot">•</span>
                 <span>Check-out: <strong>10:00 AM</strong></span>
               </div>

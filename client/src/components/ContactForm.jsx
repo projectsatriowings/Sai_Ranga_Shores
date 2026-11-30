@@ -135,7 +135,7 @@ export default function ContactForm() {
 
         {/* Check-in Date Input */}
         <div className={`cform-field ${errors.checkin ? 'has-error' : ''}`}>
-          <label htmlFor="cform-checkin">Check-in Date * <small style={{ fontWeight: 400, opacity: 0.85 }}>(Check-in 11:00 AM)</small></label>
+          <label htmlFor="cform-checkin">Check-in Date * <small style={{ fontWeight: 400, opacity: 0.85 }}>(Check-in 12:00 PM)</small></label>
           <div className="cform-input-wrap">
             <span className="cform-icon">
               <Icon name="calendar" size={17} />
@@ -175,7 +175,7 @@ export default function ContactForm() {
             </select>
           </div>
           <span className="cform-tariff-note">
-            Tariffs: ₹10k (Mon–Fri) / ₹12k (Sat–Sun) for 1 to 6 guests • Free Breakfast • Check-in: 11 AM | Check-out: 10 AM • No Pets • Near Pondicherry on ECR (40 kms before)
+            Tariffs: ₹10k (Mon–Fri) / ₹12k (Sat–Sun) for 1 to 6 guests • Free Breakfast • Check-in: 12 PM | Check-out: 10 AM • No Pets • Near Pondicherry on ECR (40 kms before)
           </span>
         </div>
 

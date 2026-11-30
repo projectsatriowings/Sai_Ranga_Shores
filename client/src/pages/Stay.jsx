@@ -216,7 +216,7 @@ export default function Stay() {
                 <div className="stay-prop-feat-ico">
                   <Icon name="clock" size={26} />
                 </div>
-                <span className="stay-prop-feat-name">In: 11 AM | Out: 10 AM</span>
+                <span className="stay-prop-feat-name">In: 12 PM | Out: 10 AM</span>
               </div>
 
               <div className="stay-prop-feat">
@@ -289,7 +289,7 @@ export default function Stay() {
                 </div>
                 <div className="stay-rules-mini-pills">
                   <span className="stay-rule-pill">
-                    <Icon name="clock" size={14} /> Check-in: <strong>11:00 AM</strong>
+                    <Icon name="clock" size={14} /> Check-in: <strong>12:00 PM</strong>
                   </span>
                   <span className="stay-rule-pill">
                     <Icon name="clock" size={14} /> Check-out: <strong>10:00 AM</strong>
@@ -323,7 +323,7 @@ export default function Stay() {
                   </li>
                   <li>
                     <Icon name="clock" size={16} className="stay-tariff-ico" />
-                    <span>Check-in: <strong>11:00 AM</strong> | Check-out: <strong>10:00 AM</strong></span>
+                    <span>Check-in: <strong>12:00 PM</strong> | Check-out: <strong>10:00 AM</strong></span>
                   </li>
                   <li>
                     <Icon name="sea" size={16} className="stay-tariff-ico" />
@@ -353,7 +353,7 @@ export default function Stay() {
                   </li>
                   <li>
                     <Icon name="clock" size={16} className="stay-tariff-ico" />
-                    <span>Check-in: <strong>11:00 AM</strong> | Check-out: <strong>10:00 AM</strong></span>
+                    <span>Check-in: <strong>12:00 PM</strong> | Check-out: <strong>10:00 AM</strong></span>
                   </li>
                   <li>
                     <Icon name="roof" size={16} className="stay-tariff-ico" />

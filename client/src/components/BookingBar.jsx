@@ -191,7 +191,7 @@ export default function BookingBar({ className = '' }) {
           role="button"
           tabIndex={0}
           onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && openCalendarFor('arrival')}
-          aria-label="Check-in date (Check-in time 11:00 AM)"
+          aria-label="Check-in date (Check-in time 12:00 PM)"
           title="Click to choose check-in date"
         >
           <Icon name="calendar" className="booking-ico" />
@@ -200,7 +200,7 @@ export default function BookingBar({ className = '' }) {
             <span className={`booking-val ${!arrival ? 'booking-val--empty' : ''}`}>
               {arrival ? formatDateDisplay(arrival) : 'Add date'}
             </span>
-            <span className="booking-sub-timing">From 11:00 AM</span>
+            <span className="booking-sub-timing">From 12:00 PM</span>
           </span>
         </div>
 
@@ -296,7 +296,7 @@ export default function BookingBar({ className = '' }) {
             >
               <span className="cal-tab-label">1. Check-in</span>
               <strong className="cal-tab-val">{arrival ? formatDateDisplay(arrival) : 'Select Date'}</strong>
-              <small className="cal-tab-sub">11:00 AM</small>
+              <small className="cal-tab-sub">12:00 PM</small>
             </button>
 
             <span className="cal-tab-sep">→</span>
@@ -427,7 +427,7 @@ export default function BookingBar({ className = '' }) {
                 </>
               ) : (
                 <span className="cal-footer-prompt">
-                  {arrival ? 'Now choose your departure date (by 10:00 AM)' : 'Choose your arrival date (from 11:00 AM)'}
+                  {arrival ? 'Now choose your departure date (by 10:00 AM)' : 'Choose your arrival date (from 12:00 PM)'}
                 </span>
               )}
             </div>

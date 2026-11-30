@@ -101,8 +101,8 @@ export default function About() {
 
             <Reveal className="about-pillar-card" delay={150}>
               <div className="about-pillar-icon"><Icon name="clock" size={30} /></div>
-              <h3>Timings: 11 AM to 10 AM</h3>
-              <p>Convenient check-in at 11:00 AM and check-out at 10:00 AM for a seamless, well-rested stay experience.</p>
+              <h3>Timings: 12 PM to 10 AM</h3>
+              <p>Convenient check-in at 12:00 PM and check-out at 10:00 AM for a seamless, well-rested stay experience.</p>
             </Reveal>
 
             <Reveal className="about-pillar-card" delay={200}>

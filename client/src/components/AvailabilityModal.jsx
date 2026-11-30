@@ -86,7 +86,7 @@ export default function AvailabilityModal({ isOpen, onClose, arrival, departure,
         {/* Stay Summary Grid */}
         <div className="avail-summary-grid">
           <div className="avail-summary-box">
-            <span className="avail-box-label">Check-in (11:00 AM)</span>
+            <span className="avail-box-label">Check-in (12:00 PM)</span>
             <span className="avail-box-val">{formatDateDisplay(arrival, true)}</span>
           </div>
           <div className="avail-summary-box">
@@ -139,7 +139,7 @@ export default function AvailabilityModal({ isOpen, onClose, arrival, departure,
             <Icon name="nopets" size={14} /> No pets allowed
           </span>
           <span className="avail-rule-chip">
-            <Icon name="clock" size={14} /> Check-in: 11:00 AM · Check-out: 10:00 AM
+            <Icon name="clock" size={14} /> Check-in: 12:00 PM · Check-out: 10:00 AM
           </span>
           <span className="avail-rule-chip">
             <Icon name="road" size={14} /> 40 kms before Pondicherry

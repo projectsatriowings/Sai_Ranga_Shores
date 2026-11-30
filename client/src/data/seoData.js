@@ -29,7 +29,7 @@ export const BUSINESS_INFO = {
   priceRange: '₹10,000 - ₹12,000',
   currenciesAccepted: 'INR',
   paymentAccepted: 'Cash, UPI, Google Pay, Bank Transfer',
-  checkinTime: '11:00',
+  checkinTime: '12:00',
   checkoutTime: '10:00',
   petsAllowed: false,
   image: `${SITE_URL}/img/hero-sunset-1280.webp`,

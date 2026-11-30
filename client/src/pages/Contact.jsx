@@ -133,7 +133,7 @@ export default function Contact() {
                     </div>
                     <div className="contact-tariff-line">
                       <span>Check-in / Check-out:</span>
-                      <strong>11:00 AM / 10:00 AM</strong>
+                      <strong>12:00 PM / 10:00 AM</strong>
                     </div>
                     <div className="contact-tariff-foot">
                       <span>✓ Up to 6 People (1 to 6 Guests covered with Free Breakfast)</span>
@@ -263,7 +263,7 @@ export default function Contact() {
               </p>
               <div className="contact-loc-rule-badges">
                 <span className="contact-rule-chip">
-                  <Icon name="clock" size={14} /> Check-in: <strong>11:00 AM</strong>
+                  <Icon name="clock" size={14} /> Check-in: <strong>12:00 PM</strong>
                 </span>
                 <span className="contact-rule-chip">
                   <Icon name="clock" size={14} /> Check-out: <strong>10:00 AM</strong>
@@ -393,7 +393,7 @@ export default function Contact() {
                   <span className="contact-perk-ico">
                     <Icon name="clock" size={17} />
                   </span>
-                  <span>In: 11:00 AM | Out: 10:00 AM</span>
+                  <span>In: 12:00 PM | Out: 10:00 AM</span>
                 </li>
                 <li>
                   <span className="contact-perk-ico">
