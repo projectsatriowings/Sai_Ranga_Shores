@@ -74,20 +74,6 @@ Tip: a golden-hour clip of the sea shot with a steady phone (10 to 20 seconds) w
 **Option B: static front-end + API elsewhere:** upload `client/dist` to Netlify / Vercel / Cloudflare Pages
 (`public/_redirects` already handles page refresh on /stay, /gallery...), deploy `server/` on a Node host, and build the client with
 `VITE_API_URL=https://your-api-host npm run build`. Set `ALLOWED_ORIGIN=https://your-site` in the server's environment.
-
-## 8. Still to confirm with the client
-
-| Item | Status / Where |
-|---|---|
-| Manager / Host (Ramesh - Cell & WhatsApp: 99400 38374) | Confirmed: `SITE.whatsapp`, `SITE.phones` |
-| Google Pay / UPI (99400 38363) | Confirmed: `SITE.gpay` |
-| Client E-mail (rameshadiant@gmail.com) | Confirmed: `SITE.email` |
-| Tariffs & Capacity (₹10k Mon–Fri, ₹12k Sat–Sun with free breakfast, max 6 people) | Confirmed: `TARIFFS`, `ROOMS`, `Stay.jsx`, `Home.jsx` |
-| Exact address and Google Maps pin | `SITE.addressLine`, `SITE.mapsUrl` |
-| Real logo (the wave mark in `components/Logo.jsx` is a placeholder) | `components/Logo.jsx` |
-| Whether WiFi and parking are available | `AMENITIES`, `FACILITIES` |
-| Permission to show people in photos (two photos with visible people and a car number plate were left out on purpose) | `GALLERY` |
-
 ## Accessibility and performance notes
 Skip link, keyboard lightbox (Esc / arrows), labelled form fields with error messages, `prefers-reduced-motion` respected,
 lazy-loaded responsive WebP images, video only loaded when allowed.
