@@ -552,6 +552,7 @@ p { margin: 0 0 1em; }
 .gallery-card-img {
   width: 100%;
   height: auto;
+  min-height: 220px;
   display: block;
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.24, 1), filter 0.4s ease;
@@ -629,47 +630,69 @@ p { margin: 0 0 1em; }
   box-shadow: 0 6px 16px rgba(216, 124, 81, 0.45);
 }
 
-/* Frosted Glass Caption Scrim */
+/* Frosted Glass Caption Scrim - Hidden by default to show 100% full photo */
 .gallery-card-scrim {
   position: absolute;
   inset: auto 0 0 0;
-  padding: 2.2rem 1.1rem 1rem;
+  padding: 1.8rem 1rem 0.85rem;
   color: #FEFEFF;
-  background: linear-gradient(180deg, transparent 0%, rgba(1, 35, 46, 0.7) 40%, rgba(1, 26, 35, 0.92) 100%);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  transform: translateY(32px);
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  background: linear-gradient(180deg, transparent 0%, rgba(1, 35, 46, 0.75) 45%, rgba(1, 26, 35, 0.94) 100%);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
   z-index: 4;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.3rem;
 }
-.gallery-card:hover .gallery-card-scrim {
+
+.gallery-card:hover .gallery-card-scrim,
+.gallery-card:focus-visible .gallery-card-scrim {
   transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (hover: none) {
+  .gallery-card-scrim {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+    padding: 1.2rem 0.85rem 0.65rem;
+    background: linear-gradient(180deg, transparent 0%, rgba(1, 35, 46, 0.82) 100%);
+  }
 }
 
 .gallery-card-title {
   margin: 0;
-  font-size: 0.88rem;
-  font-weight: 500;
-  line-height: 1.4;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
   color: #FEFEFF;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .gallery-card-cta {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: #F6AD55;
   opacity: 0;
   transform: translateY(6px);
   transition: all 0.3s ease 0.05s;
 }
-.gallery-card:hover .gallery-card-cta {
+.gallery-card:hover .gallery-card-cta,
+.gallery-card:focus-visible .gallery-card-cta {
   opacity: 1;
   transform: translateY(0);
 }

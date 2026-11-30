@@ -601,114 +601,114 @@ export default function Home() {
 
           <div className="home-facilities-grid">
             {FACILITIES.map((facility, idx) => (
-              <div key={idx} className={`home-facility-card home-facility-card--${facility.icon}`}>
-                <div className={`home-facility-icon home-facility-icon--${facility.icon}`}>
-                  <Icon name={facility.icon} size={28} />
-                </div>
-                <h4 className="home-facility-title">{facility.title}</h4>
-              </div>
+                  <div key={idx} className={`home-facility-card home-facility-card--${facility.icon}`}>
+                    <div className={`home-facility-icon home-facility-icon--${facility.icon}`}>
+                      <Icon name={facility.icon} size={28} />
+                    </div>
+                    <h4 className="home-facility-title">{facility.title}</h4>
+                  </div>
             ))}
-          </div>
-        </div>
+                </div>
+              </div>
       </section>
 
-      {/* 5. Local Experiences Section */}
-      <section id="experiences" className="home-experiences-section">
-        <Frond className="home-experiences-frond home-experiences-frond--left" seed={9} color="#1d4d3a" />
-        <Frond className="home-experiences-frond home-experiences-frond--right" seed={5} color="#1d4d3a" />
+          {/* 5. Local Experiences Section */}
+          <section id="experiences" className="home-experiences-section">
+            <Frond className="home-experiences-frond home-experiences-frond--left" seed={9} color="#1d4d3a" />
+            <Frond className="home-experiences-frond home-experiences-frond--right" seed={5} color="#1d4d3a" />
 
-        <LighthouseDoodle className="home-exp-lighthouse" color="#02485D" />
-        <WaveRipple className="home-exp-wave" color="#7DC3E2" />
+            <LighthouseDoodle className="home-exp-lighthouse" color="#02485D" />
+            <WaveRipple className="home-exp-wave" color="#7DC3E2" />
 
-        <div className="container">
-          <div className="home-section-header">
-            <div>
-              <p className="home-eyebrow">— THINGS TO DO IN PONDICHERRY —</p>
-              <h2 className="home-section-title">Explore Coastal &amp; Heritage Experiences</h2>
-            </div>
-            <Link to="/experiences" className="home-section-link">
-              View All Experiences <Icon name="arrow" size={15} />
-            </Link>
-          </div>
-
-          <div className="home-experiences-grid">
-            {EXPERIENCES.map((exp, idx) => (
-              <div key={idx} className="home-exp-card">
-                <div className="home-exp-img-box">
-                  <Img
-                    name={exp.name}
-                    alt={exp.alt}
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                  />
+            <div className="container">
+              <div className="home-section-header">
+                <div>
+                  <p className="home-eyebrow">— THINGS TO DO IN PONDICHERRY —</p>
+                  <h2 className="home-section-title">Explore Coastal &amp; Heritage Experiences</h2>
                 </div>
-                <div className="home-exp-body">
-                  <h3 className="home-exp-title">{exp.title}</h3>
-                  <p className="home-exp-desc">{exp.text}</p>
-                  <Link to="/experiences" className="home-exp-link">
-                    Explore <Icon name="arrow" size={14} />
+                <Link to="/experiences" className="home-section-link">
+                  View All Experiences <Icon name="arrow" size={15} />
+                </Link>
+              </div>
+
+              <div className="home-experiences-grid">
+                {EXPERIENCES.map((exp, idx) => (
+                  <div key={idx} className="home-exp-card">
+                    <div className="home-exp-img-box">
+                      <Img
+                        name={exp.name}
+                        alt={exp.alt}
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                      />
+                    </div>
+                    <div className="home-exp-body">
+                      <h3 className="home-exp-title">{exp.title}</h3>
+                      <p className="home-exp-desc">{exp.text}</p>
+                      <Link to="/experiences" className="home-exp-link">
+                        Explore <Icon name="arrow" size={14} />
+                      </Link>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* 6. Call To Action Banner (Deep Ocean Teal) */}
+          <section className="cta-ocean">
+            <Wave color="var(--teal)" flip />
+            <div className="cta-ocean-body">
+              <Seashell className="cta-ocean-shell" color="rgba(254,254,255,0.7)" />
+              <div className="cta-ocean-vibe-note" aria-hidden="true">
+                <span className="cta-ocean-vibe-text">Good<br />Vibes<br />Only</span>
+                <span className="cta-ocean-vibe-heart">♡</span>
+              </div>
+
+              <div className="container cta-ocean-inner">
+                <p className="home-eyebrow eyebrow--light">— YOUR COASTAL GETAWAY —</p>
+                <h2 className="cta-ocean-title">Ready for your seaside escape?</h2>
+                <p className="cta-ocean-desc">Unwind, relax and create beautiful memories at Sai Ranga Shores.</p>
+                <div className="cta-ocean-btns">
+                  <a
+                    className="btn btn--whatsapp"
+                    href={waLink('Hello Sai Ranga Shores! I would like to plan a stay.')}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <Icon name="whatsapp" size={19} /> WhatsApp Us
+                  </a>
+                  <Link className="btn btn--ghost-light" to="/contact">
+                    Book Now <Icon name="arrow" size={15} />
                   </Link>
                 </div>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 6. Call To Action Banner (Deep Ocean Teal) */}
-      <section className="cta-ocean">
-        <Wave color="var(--teal)" flip />
-        <div className="cta-ocean-body">
-          <Seashell className="cta-ocean-shell" color="rgba(254,254,255,0.7)" />
-          <div className="cta-ocean-vibe-note" aria-hidden="true">
-            <span className="cta-ocean-vibe-text">Good<br />Vibes<br />Only</span>
-            <span className="cta-ocean-vibe-heart">♡</span>
-          </div>
-
-          <div className="container cta-ocean-inner">
-            <p className="home-eyebrow eyebrow--light">— YOUR COASTAL GETAWAY —</p>
-            <h2 className="cta-ocean-title">Ready for your seaside escape?</h2>
-            <p className="cta-ocean-desc">Unwind, relax and create beautiful memories at Sai Ranga Shores.</p>
-            <div className="cta-ocean-btns">
-              <a
-                className="btn btn--whatsapp"
-                href={waLink('Hello Sai Ranga Shores! I would like to plan a stay.')}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <Icon name="whatsapp" size={19} /> WhatsApp Us
-              </a>
-              <Link className="btn btn--ghost-light" to="/contact">
-                Book Now <Icon name="arrow" size={15} />
-              </Link>
             </div>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      {/* Video Tour Modal */}
-      {showVideo && (
-        <div className="video-modal-backdrop" onClick={() => setShowVideo(false)}>
-          <div className="video-modal-content" onClick={(e) => e.stopPropagation()}>
-            <button
-              type="button"
-              className="video-modal-close"
-              onClick={() => setShowVideo(false)}
-              aria-label="Close video"
-            >
-              ✕
-            </button>
-            <video
-              controls
-              autoPlay
-              playsInline
-              className="video-modal-player"
-              src="/video/hero.mp4"
-            >
-              Your browser does not support the video tag.
-            </video>
-          </div>
-        </div>
-      )}
-    </>
-  );
+          {/* Video Tour Modal */}
+          {showVideo && (
+            <div className="video-modal-backdrop" onClick={() => setShowVideo(false)}>
+              <div className="video-modal-content" onClick={(e) => e.stopPropagation()}>
+                <button
+                  type="button"
+                  className="video-modal-close"
+                  onClick={() => setShowVideo(false)}
+                  aria-label="Close video"
+                >
+                  ✕
+                </button>
+                <video
+                  controls
+                  autoPlay
+                  playsInline
+                  className="video-modal-player"
+                  src="/video/hero.mp4"
+                >
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+          )}
+        </>
+        );
 }

@@ -15,6 +15,14 @@ const FILTER_ICONS = {
   'Garden': 'leaf',
 };
 
+function cleanTitle(alt = '') {
+  let t = alt
+    .replace(/^(Sai Ranga Shores photos|Sea view room photos Pondicherry|Pondicherry beach resort photos|Pondicherry sunrise photos|Beachfront resort Pondicherry gallery|Sea view room photo of|Pondicherry sunrise view|Observation tower view Pondicherry|Pondicherry beach resort room panorama with):\s*/i, '')
+    .replace(/^(Sai Ranga Shores photos|Pondicherry beach resort photos|Sea view room photos Pondicherry)\s*[-—:]\s*/i, '')
+    .trim();
+  return t ? t.charAt(0).toUpperCase() + t.slice(1) : alt;
+}
+
 export default function GalleryGrid() {
   const [filter, setFilter] = useState('All');
   const [open, setOpen] = useState(-1);
@@ -150,7 +158,7 @@ export default function GalleryGrid() {
 
               {/* Frosted Glass Caption Scrim */}
               <div className="gallery-card-scrim">
-                <p className="gallery-card-title">{g.alt}</p>
+                <p className="gallery-card-title">{cleanTitle(g.alt)}</p>
                 <span className="gallery-card-cta">
                   <span>View Full Photo</span>
                   <Icon name="arrow" size={12} />
